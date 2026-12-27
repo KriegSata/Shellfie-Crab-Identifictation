@@ -1,0 +1,21 @@
+{
+  "name": "Shellfie · Philippine Crab Field Guide",
+  "short_name": "Shellfie",
+  "description": "Explore the Philippine crab field guide and identify or compare crab species photos with Shellfie.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7ff",
+  "theme_color": "#f5f7ff",
+  "icons": [
+    {
+      "src": "/shellfie.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/shellfie-mascot.webp",
+      "sizes": "any",
+      "type": "image/webp"
+    }
+  ]
+}
