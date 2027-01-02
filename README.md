@@ -232,3 +232,7 @@ The approval marker is an operator assertion, not a cryptographic approval syste
 `APP_ENV=production` refuses startup without a model bundle, HTTPS origins, a 32-character reviewer key, and a ClamAV host. Before public deployment, also complete TLS/ingress configuration, decoder process isolation, schema migrations, per-reviewer identity, distributed rate limiting, backups/deletion verification, accessibility/mobile browser QA, real model evaluation, and species expert review. These are tracked in [the implementation-ready production plan](docs/production-plan.md).
 
 No external site was published, no photos were downloaded for training, and no model accuracy is claimed.
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
